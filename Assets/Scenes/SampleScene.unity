@@ -13546,6 +13546,33 @@ ReflectionProbe:
   m_UseOcclusionCulling: 1
   m_Importance: 1
   m_CustomBakedTexture: {fileID: 0}
+--- !u!1 &1473981775 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7083618076631905025, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+  m_PrefabInstance: {fileID: 7403245375282702607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1473981776 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3463614998692683208, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+  m_PrefabInstance: {fileID: 7403245375282702607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1473981777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473981775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b5cc3fc13364bc47abecf460eb695f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponAimUI
+  "Ca\xF1on": {fileID: 1473981776}
+  cam: {fileID: 963194227}
+  realAim: {fileID: 1591535079}
+  canvas: {fileID: 782628379}
+  maxDistance: 100
 --- !u!1 &1484007475
 GameObject:
   m_ObjectHideFlags: 0
@@ -19837,6 +19864,42 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 866033694}
     m_Modifications:
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: reloadTime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 3810806582412894877, guid: 257a5f3f12dfce4478c4a8f4b960e1d2, type: 3}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 711439278909059396, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      propertyPath: onFire.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 789707750156203034, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
       propertyPath: m_Name
       value: ar style gun
@@ -19886,7 +19949,10 @@ PrefabInstance:
     - {fileID: 7071497821818778375, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
     - {fileID: 1797769719270471114, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7083618076631905025, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1473981777}
   m_SourcePrefab: {fileID: 100100000, guid: 4cb60a06bb276934491581ccc7b42e02, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

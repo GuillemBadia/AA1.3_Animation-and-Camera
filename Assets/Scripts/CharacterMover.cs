@@ -10,6 +10,7 @@ public class CharacterMover : MonoBehaviour
     public float movementAcceleration;
     public float movementDeceleration;
     Vector3 currentMov;
+    Vector3 mov;
     public float speedMovement;
     public float speedTurn;
     public float jumpForce;
@@ -68,7 +69,7 @@ public class CharacterMover : MonoBehaviour
     {
         if (gd.grounded)
         {
-            Vector3 mov = input.Player.Move.ReadValue<Vector2>();
+            mov = input.Player.Move.ReadValue<Vector2>();
             mov.z = mov.y;
             mov.y = 0;
             float magnitude = Mathf.Clamp01(mov.magnitude);

@@ -3,6 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Animator))]
 public class CharacterAnimator : MonoBehaviour
 {
+
     public GroundDetector gd;
     public CharacterMover cm;
     public Camera cam;
@@ -38,7 +39,7 @@ public class CharacterAnimator : MonoBehaviour
         anim.SetFloat("Sideways", cm.velocity.x);
         anim.SetFloat("Upwards", cm.velocity.y);
         anim.SetFloat("Forward", cm.velocity.z);
-        anim.SetFloat("Rotation", cm.velocityAngular * rotationScale);
+
         anim.SetBool("Grounded", gd.grounded);
 
         FixLookat();
